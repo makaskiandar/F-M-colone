@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pliant:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+.main {
+    background-color: #0e091d;
+    height: 55vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+}
+
+.navv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    /*background-color: #3f73a3;*/
+    position: fixed;
+    height: 80px;
+    width: 100%;
+    z-index: 1;
+
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+button {
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: transparent;
+    backdrop-filter: blur(3px);
+    border: 1px solid white;
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+}
+.logo {
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    padding-left: 20px;
+}
+.navright{
+    padding-right: 20px;
+}
+.text{
+     display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+.text> :nth-child(1){
+    font-size: 75px;
+    padding-top: 145px;
+    color: white;
+    font-weight: 800;
+}
+.text> :nth-child(2){
+     font-size: 20px;
+    color: rgb(173, 165, 165);
+    text-align: center;
+    font-weight: 600;
+}
+.column{
+    background-color: rgb(223, 217, 217);
+}
+.top{
+    display: flex;
+    padding: 70px;
+}
+.leftcolumn img{
+    border-radius: 80px;
+    width: 700px;
+    padding: 50px;
+    
+}
+.rightcolumn{
+    padding: 0 60px;
+}
+.rightcolumn h1{
+   
+    font-size: 50px;
+    font-weight: 1000;
+    padding-top: 150px;
+}
+.rightcolumn p{
+    padding-top: 40px;
+    font-size: 19px;
+    color: gray;
+}
+.buttontouch{
+    background-color: #085aa7;
+    border: 1px solid black;
+    padding: 15px 28px;
+}
+.buttonn{
+    padding-top: 40px;
+}
+.bottom{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.box{
+    background-color: white;
+    border-radius: 25px;
+    padding: 30px 80px;
+    border: none;
+}
+.rate{
+    color: #085aa7;
+    font-size: 50px;
+    text-align: center;
+    justify-content: center;
+    font-weight: 800;
+}
+.texttt{
+    color: rgb(131, 123, 123);
+    font-size: 15px;
+    font-weight: 700;
+}
+.row{
+    display: flex;
+    gap: 30px;
+    padding: 0 200px;
+    padding-bottom: 100px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    background-color: rgb(7, 7, 7);
+    color: white;
+    flex-direction: column;
+}
+.top{
+    display:flex;
+    justify-content:space-between;
+    padding-bottom: 100px;
+}
+.right{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-right: 150px;
+    padding-top: 60px;
+}
+.right a{
+    display: flex;
+    flex-direction: column;
+}
+.headinggg{
+    font-size: 40px;
+    color: #087fee;
+    font-weight: 1000;
+    padding-top: 40px;
+}
+.column1{
+    padding: 0 50px;
+}
+.column1 a{
+     text-decoration: none;
+    color: grey;
+    padding: 10px 20px;
+}
+.footerbuttons button{
+    background: #222;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+.left p{
+color: rgb(107, 97, 97);
+padding: 30px 0 ;
+}
+.column1 h1{
+    font-size: 15px;
+    color: grey;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+.bottom{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.bottombuttons{
+    display: flex;
+    gap: 12px;
+}
+.bottom p{
+    color: grey;
+}
+.fbuttons{
+    border: none;
+    background: #222;
+    color: grey;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 15px;
+}

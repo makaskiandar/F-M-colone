@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pliant:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: "Open Sans", sans-serif;
+}
+
+.main {
+    background-image: url("background.jpeg");
+    height: 105vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+
+
+}
+
+.navv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    /*background-color: #3f73a3;*/
+    position: fixed;
+    height: 80px;
+    width: 100%;
+
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+button {
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: transparent;
+    backdrop-filter: blur(3px);
+    border: 1px solid white;
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+}
+.logo {
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    padding-left: 20px;
+}
+.navright{
+    padding-right: 20px;
+}
+.btn2 {
+    padding: 5px;
+    width: 200px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.textt {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.textt> :nth-child(1) {
+    padding-top:20px;
+    font-weight: 900;
+    font-size: 100px;
+    text-align: center;
+    color: white;
+}
+
+.textt> :nth-child(2) {
+    font-weight: 800;
+    font-size: 90px;
+    text-align: center;
+    color: #222a58;
+}
+
+.textt> :nth-child(3) {
+    font-weight: 800;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(59, 56, 56);
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 150px;
+}
+
+.button-container button {
+    padding: 0 px;
+    width: 300px;
+    color: white;
+    border-radius: 30px;
+    font-size: 15px;
+    background-color: transparent;
+    backdrop-filter: blur(3px);
+    border: 1px solid #9b9b9b;
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+    background-color: #28325d;
+
+}
+
+.btn1 {
+    background-color: #222a58;
+    padding:20px 50px;
+    
+    color: white;
+    border-radius: 40px;
+    font-size: 20px;
+    border: none;
+}
+
+.btn2 {
+    background-color: rgb(56, 52, 52);
+    padding: 20px 50px;
+    
+    color: white;
+    border-radius: 40px;
+    font-size: 20px;
+    border: none;
+}
+.cardstart{
+    background-color: rgb(243, 242, 242);
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.info> :nth-child(1) {
+    padding-top: 100px;
+    padding-bottom: 30px;
+    font-size: 18px;
+    color: rgb(113, 113, 233);
+    font-weight: 800;
+}
+
+.info> :nth-child(2) {
+    font-size: 60px;
+    font-weight: 800;
+    padding-bottom: 20px;
+}
+
+.info> :nth-child(3) {
+    font-size: 20px;
+    color: rgb(126, 112, 112);
+    padding-bottom: 50px;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    padding: 30px 60px;
+    flex-wrap: wrap;
+    padding-bottom: 90px;
+}
+
+.card {
+    border: none;
+    height: 690px;
+    width: 370px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.card img {
+    width: 100%;
+    position: relative;
+    object-fit: cover;
+    height: 300px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    padding: 0 20px ;
+}
+
+.description {
+    font-size: 15px;
+    color: rgb(100, 90, 90);
+    padding: 0 20px;
+}
+
+.rating {
+    margin-top: 20px;
+    padding: 10px 10px;
+}
+
+.price {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.oldprice {
+    text-decoration: line-through;
+    color: rgb(126, 117, 117);
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+.newprice {
+    color: #2563eb;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.discount {
+    display: inline-block;
+    margin: 18px 0;
+    padding: 6px 14px;
+    background: #eef3ff;
+    color: #2563eb;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.buttonss {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: -10px;
+    padding: 0 20px;
+}
+
+.buynow {
+    background: #3f73a3;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 300px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-size: 17px;
+}
+
+.cart {
+    border: none;
+    background: #f2f2f2;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 22px;
+}
+.rating> :nth-child(1){
+    font-weight: 800;
+    color: black;
+}
+.rating> :nth-child(2){
+    color: rgb(70, 66, 66);
+    font-size: 15px;
+}
+.cardimage{
+    position: relative;
+}
+
+.badge{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #3f73a3;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    z-index: 10;
+}
+
+.cardimage img{
+    width: 100%;
+    display: block;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    background-color: rgb(7, 7, 7);
+    color: white;
+    flex-direction: column;
+}
+.top{
+    display:flex;
+    justify-content:space-between;
+    padding-bottom: 100px;
+}
+.right{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-right: 150px;
+    padding-top: 60px;
+}
+.right a{
+    display: flex;
+    flex-direction: column;
+}
+.headinggg{
+    font-size: 40px;
+    color: #087fee;
+    font-weight: 1000;
+    padding-top: 40px;
+}
+.column1{
+    padding: 0 50px;
+}
+.column1 a{
+     text-decoration: none;
+    color: grey;
+    padding: 10px 20px;
+}
+.footerbuttons button{
+    background: #222;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+.left p{
+color: rgb(107, 97, 97);
+padding: 30px 0 ;
+}
+.column1 h1{
+    font-size: 15px;
+    color: grey;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+.bottom{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.bottombuttons{
+    display: flex;
+    gap: 12px;
+}
+.bottom p{
+    color: grey;
+}
+.fbuttons{
+    border: none;
+    background: #222;
+    color: grey;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 15px;
+}
