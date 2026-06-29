@@ -15,7 +15,23 @@
     background-repeat: no-repeat;
     background-size: max(1200px, 100vw);
 }
-
+#cartCount{
+    position: absolute;
+    top: 30px;
+    right: 80px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+}
 .navv {
     display: flex;
     align-items: center;
@@ -25,7 +41,7 @@
     position: fixed;
     height: 80px;
     width: 100%;
-    z-index: 1;
+    z-index: 1000;
 
 }
 
@@ -61,6 +77,9 @@ button {
 .navright{
     padding-right: 20px;
 }
+.navright button {
+    padding-right: 60px;
+}
 .text{
      display: flex;
     align-items: center;
@@ -94,8 +113,21 @@ button {
     padding: 50px;
     
 }
+.leftcolumn{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
 .rightcolumn{
     padding: 0 60px;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+.leftcolumn.show,
+.rightcolumn.show{
+    opacity: 1;
+    transform: translateY(0);
 }
 .rightcolumn h1{
    
@@ -126,6 +158,13 @@ button {
     border-radius: 25px;
     padding: 30px 80px;
     border: none;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
+}
+.box.show{
+    opacity: 1;
+    transform: translateY(0);
 }
 .rate{
     color: #085aa7;
@@ -218,4 +257,19 @@ padding: 30px 0 ;
     padding: 7px 15px;
     border-radius: 30px;
     font-size: 15px;
+}
+nav.scrolled{
+    background-color: rgb(241, 234, 234);
+    transition: 0.4s ease;
+}
+.navv.scrolled .logo{
+    color: #007bff;
+}
+.navv.scrolled .links a{
+    color: black;
+    font-weight: 500;
+}
+.navv.scrolled .navright button{
+    background: #007bff;
+    color: white;
 }

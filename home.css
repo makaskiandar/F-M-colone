@@ -4,7 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-      font-family: "Open Sans", sans-serif;
+    font-family: "Open Sans", sans-serif;
 }
 
 .main {
@@ -13,7 +13,7 @@
     position: relative;
     background-position: center center;
     background-repeat: no-repeat;
-    background-size: max(1200px, 100vw);
+    background-size: cover;
 
 
 }
@@ -23,10 +23,11 @@
     align-items: center;
     justify-content: space-between;
     padding: 20px 40px;
-    /*background-color: #3f73a3;*/
+    background-color: #3f73a3;
     position: fixed;
     height: 80px;
     width: 100%;
+    z-index: 1000;
 
 }
 
@@ -53,15 +54,18 @@ button {
     font-size: 18px;
     font-weight: bolder;
 }
+
 .logo {
     font-size: 30px;
     color: white;
     font-weight: 700;
     padding-left: 20px;
 }
-.navright{
+
+.navright {
     padding-right: 20px;
 }
+
 .btn2 {
     padding: 5px;
     width: 200px;
@@ -80,7 +84,7 @@ button {
 }
 
 .textt> :nth-child(1) {
-    padding-top:20px;
+    padding-top: 20px;
     font-weight: 900;
     font-size: 100px;
     text-align: center;
@@ -125,8 +129,8 @@ button {
 
 .btn1 {
     background-color: #222a58;
-    padding:20px 50px;
-    
+    padding: 20px 50px;
+
     color: white;
     border-radius: 40px;
     font-size: 20px;
@@ -136,13 +140,14 @@ button {
 .btn2 {
     background-color: rgb(56, 52, 52);
     padding: 20px 50px;
-    
+
     color: white;
     border-radius: 40px;
     font-size: 20px;
     border: none;
 }
-.cardstart{
+
+.cardstart {
     background-color: rgb(243, 242, 242);
 }
 
@@ -171,7 +176,8 @@ button {
     color: rgb(126, 112, 112);
     padding-bottom: 50px;
 }
-.cards{
+
+.cards {
     display: flex;
     gap: 20px;
     padding: 30px 60px;
@@ -186,19 +192,26 @@ button {
     border-radius: 20px;
     overflow: hidden;
     background-color: white;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
 }
-
+.card.show{
+    opacity: 1;
+    transform: translateY(0);
+}
 .card img {
     width: 100%;
     position: relative;
     object-fit: cover;
-    height: 300px;
+    height: auto;
+    aspect-ratio: 4/3;
 }
 
 .card h2 {
     margin-bottom: 10px;
     font-size: 28px;
-    padding: 0 20px ;
+    padding: 0 20px;
 }
 
 .description {
@@ -275,19 +288,44 @@ button {
     cursor: pointer;
     font-size: 22px;
 }
-.rating> :nth-child(1){
+
+
+#cartCount{
+    position: absolute;
+    top: 30px;
+    right: 80px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+}
+.navright button{
+    padding-right: 60px;
+}
+
+.rating> :nth-child(1) {
     font-weight: 800;
     color: black;
 }
-.rating> :nth-child(2){
+
+.rating> :nth-child(2) {
     color: rgb(70, 66, 66);
     font-size: 15px;
 }
-.cardimage{
+
+.cardimage {
     position: relative;
 }
 
-.badge{
+.badge {
     position: absolute;
     top: 15px;
     left: 15px;
@@ -299,12 +337,12 @@ button {
     z-index: 10;
 }
 
-.cardimage img{
+.cardimage img {
     width: 100%;
     display: block;
 }
 
-footer{
+footer {
     display: flex;
     justify-content: space-between;
     padding: 40px 80px;
@@ -312,69 +350,119 @@ footer{
     color: white;
     flex-direction: column;
 }
-.top{
-    display:flex;
-    justify-content:space-between;
+
+.top {
+    display: flex;
+    justify-content: space-between;
     padding-bottom: 100px;
 }
-.right{
+
+.right {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     padding-right: 150px;
     padding-top: 60px;
 }
-.right a{
+
+.right a {
     display: flex;
     flex-direction: column;
 }
-.headinggg{
+
+.headinggg {
     font-size: 40px;
     color: #087fee;
     font-weight: 1000;
     padding-top: 40px;
 }
-.column1{
+
+.column1 {
     padding: 0 50px;
 }
-.column1 a{
-     text-decoration: none;
+
+.column1 a {
+    text-decoration: none;
     color: grey;
     padding: 10px 20px;
 }
-.footerbuttons button{
+
+.footerbuttons button {
     background: #222;
     border-radius: 10px;
     border: none;
     padding: 10px 20px;
 }
-.left p{
-color: rgb(107, 97, 97);
-padding: 30px 0 ;
+
+.left p {
+    color: rgb(107, 97, 97);
+    padding: 30px 0;
 }
-.column1 h1{
+
+.column1 h1 {
     font-size: 15px;
     color: grey;
     padding-left: 20px;
     padding-bottom: 10px;
     font-weight: 800;
 }
-.bottom{
+
+.bottom {
     justify-content: space-between;
     display: flex;
     align-items: center;
 }
-.bottombuttons{
+
+.bottombuttons {
     display: flex;
     gap: 12px;
 }
-.bottom p{
+
+.bottom p {
     color: grey;
 }
-.fbuttons{
+
+.fbuttons {
     border: none;
     background: #222;
     color: grey;
     padding: 7px 15px;
     border-radius: 30px;
     font-size: 15px;
+}
+
+.purchaseAlert {
+    position: fixed;
+    top: 100px;
+    background: #4cd66c;
+    color: white;
+    padding: 25px 50px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    left: 50%;
+    transform: translate(-50%, -100px);
+    opacity: 0;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.purchaseAlert.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+nav.scrolled{
+    background-color: rgb(241, 234, 234);
+    transition: 0.4s ease;
+}
+.navv.scrolled .logo{
+    color: #007bff;
+}
+.navv.scrolled .links a{
+    color: black;
+    font-weight: 500;
+}
+.navv.scrolled .navright button{
+    background: #007bff;
+    color: white;
 }

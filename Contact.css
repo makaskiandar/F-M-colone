@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pliant:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+.main {
+    background-color: #1b4fcc;
+    height: 55vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+}
+
+.navv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    /*background-color: #3f73a3;*/
+    position: fixed;
+    height: 80px;
+    width: 100%;
+    z-index: 1000;
+
+}
+#cartCount{
+    position: absolute;
+    top: 30px;
+    right: 80px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+}
+.links {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+button {
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: transparent;
+    backdrop-filter: blur(3px);
+    border: 1px solid white;
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+}
+.logo {
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    padding-left: 20px;
+}
+.navright{
+    padding-right: 20px;
+}
+.navright button {
+    padding-right: 60px;
+}
+.text{
+     display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+.text> :nth-child(1){
+    font-size: 75px;
+    padding-top: 145px;
+    color: white;
+    font-weight: 800;
+}
+.text> :nth-child(2){
+     font-size: 20px;
+    color: rgb(173, 165, 165);
+    text-align: center;
+    font-weight: 600;
+}
+.card{
+    border: none;
+    height: 900px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 30px;
+    gap: 30px;
+    padding: 35px;
+}
+.card input{
+    border-radius: 20px;
+    width: 445px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    border:1px solid  rgb(201, 184, 184);
+    background-color: #f2f2f7;
+}
+.card input:last-of-type {
+    height: 200px;
+}
+input:focus{
+    border: 3px solid blue;
+    background-color: white;
+    outline: none;
+}
+.card h3{
+justify-content: left;
+}
+.card h1{
+    padding-top: 30px;
+    font-weight: 800;
+    padding-left: 30px;
+}
+.left{
+    padding: 100px 70px;
+}
+input::placeholder{
+    color: grey;
+    font-size: 15px;
+}
+.card button{
+    background-color:blue;
+    color: white;
+    padding: 16px 50px;
+    border: 30px;
+}
+.card1{
+    background-color: white;
+    border-radius: 20px;
+    width: 500px;
+    height: 130px;
+    display: flex;
+    flex-direction: row;
+    padding: 38px 20px;
+
+}
+.icon{
+    background-color: blue;
+    border-radius: 20px;
+    width: 60px;
+    height: 60px;
+    font-size: 23px;
+    padding: 13px 16px;
+}
+.heading{
+    font-size: 20px;
+    font-weight: 800;
+    padding-left: 30px;
+    padding-bottom: px;
+}
+.card1 p{
+    color: grey;
+    padding-left: 30px;
+}
+.align{
+    display: flex;
+    flex-direction: column;
+}
+.column{
+    display: flex;
+    flex-direction: row;
+    padding: 0 200px;
+    background-color: #f2f2f7;
+}
+.cardss{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 100px 70px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    background-color: rgb(7, 7, 7);
+    color: white;
+    flex-direction: column;
+}
+.top{
+    display:flex;
+    justify-content:space-between;
+    padding-bottom: 100px;
+}
+.right{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-right: 150px;
+    padding-top: 150px;
+}
+.right a{
+    display: flex;
+    flex-direction: column;
+}
+.headinggg{
+    font-size: 40px;
+    color: #087fee;
+    font-weight: 1000;
+    padding-top: 40px;
+}
+.column1{
+    padding: 0 50px;
+}
+.column1 a{
+     text-decoration: none;
+    color: grey;
+    padding: 10px 20px;
+}
+.footerbuttons button{
+    background: #222;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+.left p{
+color: rgb(107, 97, 97);
+padding: 30px 0 ;
+}
+.column1 h1{
+    font-size: 15px;
+    color: grey;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+.bottom{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.bottombuttons{
+    display: flex;
+    gap: 12px;
+}
+.bottom p{
+    color: grey;
+}
+.fbuttons{
+    border: none;
+    background: #222;
+    color: grey;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+nav.scrolled{
+    background-color: rgb(241, 234, 234);
+    transition: 0.4s ease;
+}
+.navv.scrolled .logo{
+    color: #007bff;
+}
+.navv.scrolled .links a{
+    color: black;
+    font-weight: 500;
+}
+.navv.scrolled .navright button{
+    background: #007bff;
+    color: white;
+}
