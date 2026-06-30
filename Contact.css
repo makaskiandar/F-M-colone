@@ -28,7 +28,8 @@
     z-index: 1000;
 
 }
-#cartCount{
+
+#cartCount {
     position: absolute;
     top: 30px;
     right: 80px;
@@ -45,6 +46,7 @@
     border: none;
     padding: 12px;
 }
+
 .links {
     display: flex;
     list-style: none;
@@ -68,39 +70,46 @@ button {
     font-size: 18px;
     font-weight: bolder;
 }
+
 .logo {
     font-size: 30px;
     color: white;
     font-weight: 700;
     padding-left: 20px;
 }
-.navright{
+
+.navright {
     padding-right: 20px;
 }
+
 .navright button {
     padding-right: 60px;
 }
-.text{
-     display: flex;
+
+.text {
+    display: flex;
     align-items: center;
     flex-direction: column;
     position: relative;
     gap: 23px;
     padding: 0 30px;
 }
-.text> :nth-child(1){
+
+.text> :nth-child(1) {
     font-size: 75px;
     padding-top: 145px;
     color: white;
     font-weight: 800;
 }
-.text> :nth-child(2){
-     font-size: 20px;
+
+.text> :nth-child(2) {
+    font-size: 20px;
     color: rgb(173, 165, 165);
     text-align: center;
     font-weight: 600;
 }
-.card{
+
+.card {
     border: none;
     height: 900px;
     width: 500px;
@@ -111,46 +120,55 @@ button {
     gap: 30px;
     padding: 35px;
 }
-.card input{
+
+.card input {
     border-radius: 20px;
     width: 445px;
     height: 50px;
     align-items: center;
     justify-content: center;
     padding: 30px;
-    border:1px solid  rgb(201, 184, 184);
+    border: 1px solid rgb(201, 184, 184);
     background-color: #f2f2f7;
 }
+
 .card input:last-of-type {
     height: 200px;
 }
-input:focus{
+
+input:focus {
     border: 3px solid blue;
     background-color: white;
     outline: none;
 }
-.card h3{
-justify-content: left;
+
+.card h3 {
+    justify-content: left;
 }
-.card h1{
+
+.card h1 {
     padding-top: 30px;
     font-weight: 800;
     padding-left: 30px;
 }
-.left{
+
+.leftt {
     padding: 100px 70px;
 }
-input::placeholder{
+
+input::placeholder {
     color: grey;
     font-size: 15px;
 }
-.card button{
-    background-color:blue;
+
+.card button {
+    background-color: blue;
     color: white;
     padding: 16px 50px;
     border: 30px;
 }
-.card1{
+
+.card1 {
     background-color: white;
     border-radius: 20px;
     width: 500px;
@@ -160,7 +178,8 @@ input::placeholder{
     padding: 38px 20px;
 
 }
-.icon{
+
+.icon {
     background-color: blue;
     border-radius: 20px;
     width: 60px;
@@ -168,33 +187,39 @@ input::placeholder{
     font-size: 23px;
     padding: 13px 16px;
 }
-.heading{
+
+.heading {
     font-size: 20px;
     font-weight: 800;
     padding-left: 30px;
     padding-bottom: px;
 }
-.card1 p{
+
+.card1 p {
     color: grey;
     padding-left: 30px;
 }
-.align{
+
+.align {
     display: flex;
     flex-direction: column;
 }
-.column{
+
+.column {
     display: flex;
     flex-direction: row;
     padding: 0 200px;
     background-color: #f2f2f7;
 }
-.cardss{
+
+.cardss {
     display: flex;
     flex-direction: column;
     gap: 20px;
     padding: 100px 70px;
 }
-footer{
+
+footer {
     display: flex;
     justify-content: space-between;
     padding: 40px 80px;
@@ -202,65 +227,78 @@ footer{
     color: white;
     flex-direction: column;
 }
-.top{
-    display:flex;
-    justify-content:space-between;
+
+.top {
+    display: flex;
+    justify-content: space-between;
     padding-bottom: 100px;
 }
-.right{
+
+.right {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     padding-right: 150px;
     padding-top: 150px;
 }
-.right a{
+
+.right a {
     display: flex;
     flex-direction: column;
 }
-.headinggg{
+
+.headinggg {
     font-size: 40px;
     color: #087fee;
     font-weight: 1000;
     padding-top: 40px;
 }
-.column1{
+
+.column1 {
     padding: 0 50px;
 }
-.column1 a{
-     text-decoration: none;
+
+.column1 a {
+    text-decoration: none;
     color: grey;
     padding: 10px 20px;
 }
-.footerbuttons button{
+
+.footerbuttons button {
     background: #222;
     border-radius: 10px;
     border: none;
     padding: 10px 20px;
 }
-.left p{
-color: rgb(107, 97, 97);
-padding: 30px 0 ;
+
+.left p {
+    color: rgb(107, 97, 97);
+    padding: 30px 0;
 }
-.column1 h1{
+
+.column1 h1 {
     font-size: 15px;
     color: grey;
     padding-left: 20px;
     padding-bottom: 10px;
     font-weight: 800;
 }
-.bottom{
+
+.bottom {
     justify-content: space-between;
     display: flex;
     align-items: center;
 }
-.bottombuttons{
+
+.bottombuttons {
     display: flex;
     gap: 12px;
 }
-.bottom p{
+
+.bottom p {
     color: grey;
 }
-.fbuttons{
+
+.fbuttons {
     border: none;
     background: #222;
     color: grey;
@@ -268,18 +306,304 @@ padding: 30px 0 ;
     border-radius: 30px;
     font-size: 15px;
 }
-nav.scrolled{
+
+nav.scrolled {
     background-color: rgb(241, 234, 234);
     transition: 0.4s ease;
 }
-.navv.scrolled .logo{
+
+.navv.scrolled .logo {
     color: #007bff;
 }
-.navv.scrolled .links a{
+
+.navv.scrolled .links a {
     color: black;
     font-weight: 500;
 }
-.navv.scrolled .navright button{
+
+.navv.scrolled .navright button {
     background: #007bff;
     color: white;
+}
+
+/* ===========================
+   TABLETS (768px - 1024px)
+=========================== */
+
+@media (max-width:1024px) {
+
+    .column {
+        flex-direction: column;
+        padding: 50px;
+        align-items: center;
+    }
+
+    .leftt,
+    .cardss {
+        padding: 40px 0;
+    }
+
+    .card,
+    .card1 {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .card input {
+        width: 100%;
+    }
+
+    .top {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .right {
+        padding: 0;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .bottombuttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px) {
+
+    /* ---------- NAVBAR ---------- */
+
+    .navv {
+        padding: 0 5px;
+        gap: 10px;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 50px;
+
+    }
+
+    .logo {
+        font-size: 18px;
+        padding-left: 0;
+        white-space: nowrap;
+    }
+
+    .links {
+        gap: 18px;
+    }
+
+    .links a {
+        font-size: 15px;
+    }
+
+    .navright {
+        padding-right: 0;
+    }
+
+    .navright button {
+        font-size: 14px;
+        padding: 8px 35px 8px 15px;
+    }
+
+    #cartCount {
+        top: 30px;
+        right: 18px;
+        width: 18px;
+        height: 18px;
+        font-size: 11px;
+        padding: 9px;
+    }
+
+    .navv.scrolled .navright button {
+        background: #007bff;
+        color: white;
+        font-size: 8px;
+    }
+
+    /* ---------- HERO ---------- */
+
+    .main {
+        height: 45vh;
+    }
+
+    .text {
+        padding: 0 20px;
+    }
+
+    .text>:nth-child(1) {
+        font-size: 42px;
+        padding-top: 120px;
+        text-align: center;
+    }
+
+    .text>:nth-child(2) {
+        font-size: 16px;
+    }
+
+    .text br {
+        display: none;
+    }
+
+    /* ---------- CONTACT ---------- */
+
+    .column {
+        flex-direction: column;
+        padding: 30px 15px;
+        align-items: center;
+    }
+
+    .leftt,
+    .cardss {
+        padding: 20px 0;
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .card h1 {
+        padding: 0;
+        font-size: 28px;
+    }
+
+    .card input {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .card button {
+        width: 100%;
+    }
+
+    .card1 {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .icon {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        padding: 10px 13px;
+    }
+
+    .heading {
+        font-size: 18px;
+        padding-left: 20px;
+    }
+
+    .card1 p {
+        padding-left: 20px;
+        font-size: 14px;
+    }
+
+    /* ---------- FOOTER ---------- */
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .top {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .headinggg {
+        font-size: 30px;
+    }
+
+    .left p br {
+        display: none;
+    }
+
+    .right {
+        padding: 0;
+        grid-template-columns: 1fr 1fr ;
+        gap: 20px;
+    }
+
+    .column1 {
+        padding: 0;
+    }
+
+    .bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .bottombuttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .fbuttons {
+        font-size: 13px;
+    }
+
+}
+
+
+/* ===========================
+   SMALL PHONES
+=========================== */
+
+@media (max-width:480px) {
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .links {
+        gap: 10px;
+    }
+
+    .links a {
+        font-size: 13px;
+    }
+
+    .navright button {
+        font-size: 10px;
+        padding-right: 0px;
+        padding: 6px 30px;
+        width: 100px;
+    }
+
+    #cartCount {
+        right: 32px;
+        top: 30px;
+    }
+
+    .text>:nth-child(1) {
+        font-size: 34px;
+    }
+
+    .text>:nth-child(2) {
+        font-size: 14px;
+    }
+
+    .right {
+        grid-template-columns: 1fr 1fr 1fr;
+        
+    }
 }

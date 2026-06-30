@@ -273,3 +273,169 @@ nav.scrolled{
     background: #007bff;
     color: white;
 }
+/* ================= PHONES ================= */
+
+@media (max-width:768px){
+
+    /* NAVBAR */
+
+    .navv{
+        padding:12px;
+        height:70px;
+    }
+
+    .logo{
+        font-size:14px;
+        padding-left:0;
+    }
+
+    .links{
+        gap:12px;
+        padding:0 8px;
+    }
+
+    .links a{
+        font-size:10px;
+    }
+
+    .navright button{
+        padding: 7px 20px;
+        padding-right: 45px;
+        font-size: 10px;
+    }
+
+    #cartCount{
+        width:2px;
+        height:2px;
+        font-size:10px;
+        top:23px;
+        right:42px;
+    }
+
+    /* SCROLLED NAV */
+
+    .navv.scrolled .navright button{
+        background:#007bff;
+        color:white;
+         padding: 7px 20px;
+        padding-right: 45px;
+        font-size: 9px;
+    }
+
+    /* HERO */
+
+    .main{
+        height:45vh;
+    }
+
+    .text{
+        gap:18px;
+    }
+
+    .text>:nth-child(1){
+        font-size:42px;
+        padding-top:120px;
+        text-align:center;
+    }
+
+    .text>:nth-child(2){
+        font-size:15px;
+    }
+
+    /* ABOUT SECTION */
+
+    .top{
+        flex-direction:column;
+        align-items:center;
+        padding:30px 20px;
+    }
+
+    .leftcolumn img{
+        width:100%;
+        padding:0;
+        border-radius:30px;
+    }
+
+    .rightcolumn{
+        padding:30px 10px;
+        text-align:center;
+    }
+
+    .rightcolumn h1{
+        padding-top:20px;
+        font-size:34px;
+    }
+
+    .rightcolumn p{
+        font-size:16px;
+        line-height:1.6;
+    }
+
+    .buttonn{
+        display:flex;
+        justify-content:center;
+    }
+
+    /* STATS */
+
+    .row{
+        flex-direction:column;
+        padding:30px 20px 60px;
+        gap:20px;
+        padding-left: 50px;
+    }
+
+    .box{
+        width:100%;
+        padding:20px;
+    }
+
+    .rate{
+        font-size:30px;
+    }
+
+    /* FOOTER */
+
+    footer{
+        padding:40px 25px;
+    }
+
+    .left p{
+        font-size:14px;
+    }
+
+    .right{
+        grid-template-columns:1fr 1fr 1fr;
+        gap:10px;
+        padding-right:0;
+    }
+
+    .column1{
+        padding:0;
+    }
+
+    .footerbuttons{
+        display:flex;
+        flex-wrap:wrap;
+        gap:0;
+       
+    }
+    .bottom{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .bottom p{
+        margin-top:45px;
+        padding-top: 30px;
+        padding-bottom: 25px;
+    }
+
+    .bottombuttons{
+        display:flex;
+        flex-direction:column;
+        gap:5px;
+        padding:0 10px;
+    }
+
+}

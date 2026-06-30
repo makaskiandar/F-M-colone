@@ -196,10 +196,12 @@ button {
     transform: translateY(60px);
     transition: all 0.8s ease;
 }
-.card.show{
+
+.card.show {
     opacity: 1;
     transform: translateY(0);
 }
+
 .card img {
     width: 100%;
     position: relative;
@@ -290,7 +292,7 @@ button {
 }
 
 
-#cartCount{
+#cartCount {
     position: absolute;
     top: 30px;
     right: 80px;
@@ -307,7 +309,8 @@ button {
     border: none;
     padding: 12px;
 }
-.navright button{
+
+.navright button {
     padding-right: 60px;
 }
 
@@ -451,18 +454,283 @@ footer {
     transform: translate(-50%, 0);
     opacity: 1;
 }
-nav.scrolled{
+
+nav.scrolled {
     background-color: rgb(241, 234, 234);
     transition: 0.4s ease;
 }
-.navv.scrolled .logo{
+
+.navv.scrolled .logo {
     color: #007bff;
 }
-.navv.scrolled .links a{
+
+.navv.scrolled .links a {
     color: black;
     font-weight: 500;
 }
-.navv.scrolled .navright button{
+
+.navv.scrolled .navright button {
     background: #007bff;
     color: white;
+}
+
+/* ================= TABLETS ================= */
+
+@media (max-width: 992px) {
+
+    /* NAVBAR */
+
+    .navv {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 22px;
+        padding-left: 0;
+    }
+
+    .links {
+        gap: 25px;
+    }
+
+    .links a {
+        font-size: 16px;
+    }
+
+    .navright {
+        padding-right: 0;
+    }
+
+    .navright button {
+        padding: 10px 35px;
+        font-size: 15px;
+    }
+
+    #cartCount {
+        top: 24px;
+        right: 30px;
+    }
+
+    /* HERO */
+
+    .textt>:nth-child(1) {
+        font-size: 70px;
+    }
+
+    .textt>:nth-child(2) {
+        font-size: 60px;
+    }
+
+    .textt>:nth-child(3) {
+        font-size: 18px;
+    }
+
+    .homebuttons {
+        display: flex;
+        gap: 20px;
+    }
+
+    .btn1,
+    .btn2 {
+        width: 180px;
+        padding: 16px;
+        font-size: 18px;
+    }
+
+    /* CARDS */
+
+    .cards {
+        justify-content: center;
+        padding: 30px;
+    }
+
+    .card {
+        width: 45%;
+        height: auto;
+    }
+
+    /* FOOTER */
+
+    .top {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .right {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 0;
+    }
+
+    .column1 {
+        padding: 0;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .bottombuttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+
+/* ================= PHONES ================= */
+
+@media (max-width:768px) {
+
+    /* NAVBAR */
+
+    .navv {
+        padding: 12px;
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    .links {
+        gap: 12px;
+        padding: 0 8px;
+    }
+
+    .links a {
+        font-size: 10px;
+    }
+
+    .navright button {
+        padding: 4px 20px;
+        font-size: 14px;
+        padding-right: 45px;
+        font-size: 15px;
+    }
+
+    #cartCount {
+        width: 2px;
+        height: 2px;
+        font-size: 10px;
+        top: 23px;
+        right: 25px;
+    }
+
+    .navv.scrolled .navright button {
+          background:#007bff;
+    color:white;
+    padding:4px 20px;
+    padding-right:45px;
+    font-size: 14px;
+    }
+
+    /* HERO */
+
+    .button-container {
+        padding-top: 120px;
+    }
+
+    .button-container button {
+        width: 230px;
+        font-size: 15px;
+    }
+
+    .textt>:nth-child(1) {
+        font-size: 46px;
+    }
+
+    .textt>:nth-child(2) {
+        font-size: 38px;
+    }
+
+    .textt>:nth-child(3) {
+        font-size: 15px;
+    }
+
+    .homebuttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn1,
+    .btn2 {
+        width: 220px;
+    }
+
+    /* SECTION */
+
+    .info>:nth-child(2) {
+        font-size: 38px;
+        text-align: center;
+    }
+
+    .info>:nth-child(3) {
+        font-size: 16px;
+        text-align: center;
+        padding: 0 20px 40px;
+    }
+
+    /* CARDS */
+
+    .cards {
+        padding: 20px;
+    }
+
+    .card {
+        width: 90%;
+        padding: 20px 0;
+    }
+
+    .newprice {
+        font-size: 22px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 40px 25px;
+    }
+
+    .left p {
+        font-size: 14px;
+    }
+
+    .right {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+    }
+
+    .footerbuttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 0 10px;
+    }
+
+    .bottom p {
+        margin-top: 0-45px;
+    }
+
+    .bottombuttons {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 5px;
+        padding: 0 10px;
+    }
+.purchaseAlert{
+    width: 90%;
+    max-width: 350px;
+    padding: 18px 20px;
+    font-size: 14px;
+    text-align: center;
+    top: 85px;
+}
+.purchaseAlert{
+    max-width: 420px;
+}
 }
